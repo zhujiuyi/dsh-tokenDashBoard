@@ -121,4 +121,4 @@ docs/images/          截图
 
 ## 许可
 
-MIT
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE) 适用于 zhujiuyi 拥有版权且有权授权的内容；第三方内容仍遵循各自原有许可，已授予的旧版本许可不受影响。
